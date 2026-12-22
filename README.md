@@ -3,7 +3,7 @@
 > Part of [TurnBase](https://github.com/turnbase-platform/turnbase), a platform for turn-based multiplayer games — this is the first official game, and the reference for writing one. Start at the [umbrella README](https://github.com/turnbase-platform/turnbase#readme).
 
 Tic-Tac-Toe for TurnBase. It exists to prove the Game Development Kit is implementable by someone outside
-the platform team, so it is a **consumer**: its backend (Java 21, runs in the Game Host's Espresso) compiles
+the platform team, so it is a **consumer**: its backend (Java 21, runs in a gVisor sandbox) compiles
 against `io.github.turnbase-platform:turnbase-sdk` (scope `provided`) and its frontend bundles
 `@turnbase-platform/gdk`. A dependency on `turnbase-game-host` or `turnbase-common` is banned by the enforcer.
 
