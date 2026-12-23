@@ -39,7 +39,7 @@ export function initialModel(selfId: string | null): Model {
     over: false,
     yourMark: "",
     selfId,
-    message: "Waiting for the game…",
+    message: "Waiting for the game...",
     result: null,
   };
 }
@@ -81,12 +81,10 @@ function resultLine(model: Model, result: GameResult): string {
   if (result.winnerMark === "") return "Draw.";
   const forfeit = result.reason === "forfeit";
   if (model.yourMark === "") {
-    return forfeit
-      ? `${result.winnerMark} won — their opponent left.`
-      : `${result.winnerMark} won.`;
+    return forfeit ? `${result.winnerMark} won: their opponent left.` : `${result.winnerMark} won.`;
   }
   if (result.winnerMark !== model.yourMark) return "You lost.";
-  return forfeit ? "Your opponent left — you win." : "You won.";
+  return forfeit ? "Your opponent left. You win." : "You won.";
 }
 
 /** True when this client may mark a cell right now. */
@@ -99,7 +97,7 @@ export function canMove(model: Model, cell: number): boolean {
 export function statusLine(model: Model): string {
   if (model.over && model.result !== null) return resultLine(model, model.result);
   if (model.message !== "") return model.message;
-  if (model.turn === null) return "Waiting for the game…";
+  if (model.turn === null) return "Waiting for the game...";
   if (model.over) return "Game over.";
   if (model.selfId === null) return "Spectating.";
   return model.turn === model.selfId ? "Your turn." : "Opponent's turn.";

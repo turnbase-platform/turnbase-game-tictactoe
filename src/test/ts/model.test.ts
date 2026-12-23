@@ -8,7 +8,7 @@ describe("model", () => {
   it("starts with an empty board and nobody's turn", () => {
     const m = initialModel("a");
     expect(m.board).toEqual(Array<string>(9).fill(""));
-    expect(statusLine(m)).toBe("Waiting for the game…");
+    expect(statusLine(m)).toBe("Waiting for the game...");
   });
 
   it("takes the full picture from the first view, then applies deltas", () => {
@@ -68,11 +68,11 @@ describe("model", () => {
     it("names the winning mark to a spectator", () => {
       expect(as("", result("X", "three in a row"))).toBe("X won.");
       expect(as("", result("O", "three in a row"))).toBe("O won.");
-      expect(as("", result("O", "forfeit"))).toBe("O won — their opponent left.");
+      expect(as("", result("O", "forfeit"))).toBe("O won: their opponent left.");
     });
 
     it("gives the winner the forfeit reason", () => {
-      expect(as("O", result("O", "forfeit"))).toBe("Your opponent left — you win.");
+      expect(as("O", result("O", "forfeit"))).toBe("Your opponent left. You win.");
     });
 
     it("leaves the status alone for a payload that is not a result", () => {

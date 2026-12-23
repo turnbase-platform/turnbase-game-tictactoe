@@ -116,7 +116,7 @@ public final class TicTacToeGame implements TurnBaseGame<TicTacToeState> {
     var nextState =
         new TicTacToeState(s.board(), s.xPlayer(), s.xTeam(), s.oPlayer(), s.oTeam(), winner, true);
     return PlayerLeftResult.from(nextState)
-        .effect(Effects.log("**" + ctx.player().displayName() + "** left — the opponent wins"))
+        .effect(Effects.log("**" + ctx.player().displayName() + "** left. The opponent wins."))
         .effect(
             Effects.gameOver(
                 outcome(nextState, winner), GameMessage.Result.of(s.markOf(winner), "forfeit")))

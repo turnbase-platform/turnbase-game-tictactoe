@@ -1,7 +1,7 @@
 {
   "manifestVersion": "1",
   "title": "Tic-Tac-Toe",
-  "shortDescription": "Three in a row wins. The classic two-player game on a 3×3 grid.",
+  "shortDescription": "Three in a row wins. The classic two-player game on a 3x3 grid.",
   "version": "1.0.0",
   "gdkApiVersion": "0.3.0",
   "runtime": "jvm",
