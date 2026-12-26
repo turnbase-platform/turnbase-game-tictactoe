@@ -9,7 +9,7 @@
     "node": ">=22.20.0"
   },
   "scripts": {
-    "build": "esbuild src/main/ts/main.ts --bundle --format=esm --target=es2022 --minify --outfile=target/bundle/frontend/main.js",
+    "build": "esbuild src/main/ts/main.ts --bundle --format=esm --target=es2022 --outfile=target/bundle/frontend/main.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src/main/ts src/test/ts",
     "format": "prettier --write \"src/**/*.ts\"",

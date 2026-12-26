@@ -8,6 +8,10 @@
   "backend": { "path": "backend/tictactoe.jar", "entryPoint": "io.turnbase.games.tictactoe.TicTacToeGame" },
   "frontend": { "entryPoint": "frontend/main.js" },
   "infoDoc": "INFO.md",
+  "ageRating": 3,
+  "contentWarnings": [],
+  "license": "Apache-2.0",
+  "assetCredits": [],
   "tags": ["classic", "strategy", "two-player"],
   "capabilities": { "ai": false, "spectators": true, "midGameJoin": false },
   "teamTemplates": [
